@@ -2,8 +2,7 @@
 
 An interactive Power BI dashboard that analyzes e-commerce sales performance across categories, customers, states, payment modes, and time periods.
 
-![Dashboard Preview](images/dashboard.png)
-
+![E-commerce Sales Dashboard](Sales_Dashboard.png)
 ## 📌 Project Overview
 
 This dashboard helps business users understand **what is selling, where, to whom, and how much profit it generates**. It turns raw order data into clear visuals so decisions on inventory, pricing, and regional focus can be made quickly.
